@@ -1,0 +1,17 @@
+{
+  "name": "Collaborative Health",
+  "short_name": "CollabHealth",
+  "description": "Private health circles for activity, food, recovery, and wearable insights.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#f7f4ee",
+  "icons": [
+    {
+      "src": "/pwa.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
